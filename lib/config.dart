@@ -6,5 +6,5 @@
 /// Android emulator reaching a backend on your computer: http://10.0.2.2:3000
 const String kApiBaseUrl = String.fromEnvironment(
   'API_BASE_URL',
-  defaultValue: 'http://localhost:3000',
+  defaultValue: 'https://pantryai-update.vercel.app',
 );
